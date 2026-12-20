@@ -84,10 +84,7 @@ export default function App() {
         {/* HOME */}
         {view === 'home' && (
           <div className="animate-fade-in">
-            <Hero onSearch={handleSearch} onNavigate={goHome} />
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-6 relative z-20 mb-10">
-              <SearchBar onSelectBrand={openBrand} />
-            </div>
+            <Hero onSearch={handleSearch} onNavigate={goHome} onSelectBrand={openBrand} />
             <div ref={brandsRef}><BrandsGrid onSelectBrand={openBrand} /></div>
             <div ref={upcomingRef}><UpcomingSection onSelectBrand={openBrand} /></div>
             <StatsStrip />
