@@ -1,6 +1,6 @@
 import { BRANDS } from '../data/brands'
 
-export default function Footer({ onSelectBrand, onNavigate }) {
+export default function Footer({ onSelectBrand, onNavigate, onBlog }) {
   return (
     <footer className="border-t border-white/[0.06] bg-charcoal mt-16">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 grid grid-cols-1 md:grid-cols-3 gap-10">
@@ -68,6 +68,14 @@ export default function Footer({ onSelectBrand, onNavigate }) {
                 </button>
               </li>
             ))}
+            <li>
+              <button onClick={onBlog} className="hover:text-chrome hover:text-brand transition-colors flex items-center gap-1.5">
+                <svg className="w-3 h-3" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M12 20h9M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/>
+                </svg>
+                Car Blog
+              </button>
+            </li>
           </ul>
         </div>
       </div>
